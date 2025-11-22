@@ -1,0 +1,45 @@
+
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+#rowData, .content { padding-left: 80px; }
+
+.row .main { height: 300px; cursor: pointer; position: relative; }
+.row .text { position: absolute; top: 100%; left: 0; transition: 0.5s; background-color: rgba(255,255,255,0.577); }
+.row .main:hover .text { top: 0; }
+
+.side-nav { background-color: white; height: 100vh; position: fixed; top: 0; left: 0; z-index: 1050; }
+.side-nav .main { width: 80px; }
+.side-nav .toggle { position: relative; height: 300px; margin-top: 20px; overflow: hidden; }
+.side-nav .toggle-menu { position: absolute; top: 100%; left: -20px; transition: top 0.7s, left 0.5s; }
+.side-nav .toggle-menu li { cursor: pointer; padding-left: 8px; }
+
+.side-nav img { width: 50px; }
+
+.menu {
+  display: flex;
+  overflow: hidden;
+  transition: width 0.45s ease, padding 0.45s ease;
+  width: 0;
+  padding-left: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  white-space: nowrap;
+}
+.menu.show-menu {
+  width: 260px;
+  padding-left: 30px;
+}
+
+.toggle-menu.animate { top: 0 !important; left: 0 !important; }
+
+.form-control::placeholder { color: white; }
+.area { cursor: pointer; }
+.ingDes { height: 150px; overflow: hidden; }
+
+.contact input::placeholder { color: black; }
+
+@media (max-width: 768px) {
+  .menu.show-menu { width: 200px; padding-left: 18px; }
+  #rowData, .content { padding-left: 70px; }
+  .row .main { height: 220px; }
+}
